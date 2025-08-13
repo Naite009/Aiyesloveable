@@ -18,12 +18,14 @@
     "react-router-dom": "^6.26.2",
     "uuid": "^11.1.0"
   },
+
 "scripts": {
   "dev": "vite",
-  "build": "vite build",
+  "build": "tsc -b && vite build",
   "build:dev": "vite build --mode development",
-  "preview": "vite preview"
-}
+  "preview": "vite preview", 
+  "lint": "eslint ."
+},
  
   "devDependencies": {
     "@types/react": "^18.2.61",
